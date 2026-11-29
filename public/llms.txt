@@ -1,0 +1,19 @@
+# Chaudhry Usman — AI Implementation Consultant
+
+> Builds AI receptionists, speed-to-lead and GoHighLevel automation for service businesses. Founder of TRXmode AI Systems. 20+ years in marketing, fleet operations and e-commerce. Based in Islamabad, Pakistan; open to remote roles on US hours.
+
+## Experience
+- Founder & AI Implementation Consultant, TRXmode AI Systems (2026 – present): https://trxmode.com
+- E-commerce Consultant, Independent (2018 – present)
+- Operations Manager, Alfaf Group, Jeddah, Saudi Arabia (2009 – 2017): daily operations for a 500-taxi fleet
+- Assistant Marketing Manager, Adsells, Lahore, Pakistan (2004 – 2008)
+
+## Work (demos use fictional data)
+- [Lead Desk: HVAC CRM demo](https://chaudhry-usman-portfolio.vercel.app/demos/lead-desk/index.html)
+- [HVAC Speed-to-Lead prototype](https://chaudhry-usman-portfolio.vercel.app/demos/hvac-speed-to-lead/index.html)
+- [Missed-Call Revenue Calculator](https://trxmode.com/calculator)
+- [Source code on GitHub](https://github.com/xschaudhry)
+
+## Contact
+- Email: chaudhry@trxmode.com
+- LinkedIn: https://www.linkedin.com/in/xschaudhry/

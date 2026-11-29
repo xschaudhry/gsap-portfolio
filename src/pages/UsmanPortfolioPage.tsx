@@ -244,7 +244,7 @@ export default function UsmanPortfolioPage() {
 
       <main id="main">
         <section className="hero-section" id="top">
-          <p className="eyebrow hero-reveal"><span className="status-dot" /> AI AUTOMATION CONSULTANT <span className="eyebrow-divider">/</span> TRXMODE</p>
+          <p className="eyebrow hero-reveal"><span className="status-dot" /> AI IMPLEMENTATION CONSULTANT <span className="eyebrow-divider">/</span> TRXMODE</p>
           <h1 className="hero-name hero-reveal">CHAUDHRY USMAN</h1>
           <div className="hero-lower">
             <div className="hero-services hero-reveal" aria-label="Areas of work">
@@ -272,13 +272,15 @@ export default function UsmanPortfolioPage() {
           <div className="intro-grid">
             <h2 className="section-heading scroll-reveal">Automation should solve a <em>business problem</em> before it adds another tool.</h2>
             <div className="intro-copy scroll-reveal">
-              <p>I’ve spent more than a decade building and operating e-commerce, product, and AI ventures. That work taught me where small teams lose time and revenue: unanswered calls, slow lead response, quotes that take too long, and admin that depends on someone remembering.</p>
+              <p>I’ve spent 20+ years on the business side: five years in advertising in Lahore, nine years running daily operations for a 500-taxi fleet in Jeddah, and e-commerce consulting since 2018. That work taught me where teams lose time and revenue: unanswered calls, slow lead response, quotes that take too long, and admin that depends on someone remembering.</p>
               <p>Through TRXmode, I turn those gaps into focused systems—connected to the CRM, phone, calendar, and rules the business already relies on.</p>
               <a className="text-link" href="https://www.linkedin.com/in/xschaudhry/" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
             </div>
           </div>
-          <div className="experience-strip scroll-reveal"><span className="experience-date">2026 — NOW</span><div><b>Founder & AI Automation Consultant</b><small>TRXmode AI Systems · Wolfpack Ventures LLC</small></div><span className="experience-note">Remote · Service businesses</span></div>
-          <div className="experience-strip scroll-reveal"><span className="experience-date">BEFORE 2026</span><div><b>Founder & Operator</b><small>E-commerce · Product development · AI ventures</small></div><span className="experience-note">Built and operated end to end</span></div>
+          <div className="experience-strip scroll-reveal"><span className="experience-date">2026 — NOW</span><div><b>Founder & AI Implementation Consultant</b><small>TRXmode AI Systems · Wolfpack Ventures LLC</small></div><span className="experience-note">Remote · Service businesses</span></div>
+          <div className="experience-strip scroll-reveal"><span className="experience-date">2018 — NOW</span><div><b>E-commerce Consultant</b><small>Independent</small></div><span className="experience-note">Sourcing · Store build · Paid ads</span></div>
+          <div className="experience-strip scroll-reveal"><span className="experience-date">2009 — 2017</span><div><b>Operations Manager</b><small>Alfaf Group · Jeddah, Saudi Arabia</small></div><span className="experience-note">500-taxi fleet operations</span></div>
+          <div className="experience-strip scroll-reveal"><span className="experience-date">2004 — 2008</span><div><b>Assistant Marketing Manager</b><small>Adsells · Lahore, Pakistan</small></div><span className="experience-note">Advertising campaigns</span></div>
         </section>
 
         <section className="work-section section-pad" id="work">
