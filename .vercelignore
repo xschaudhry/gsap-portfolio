@@ -1,0 +1,7 @@
+node_modules/
+dist/
+work/
+.git/
+*.code-workspace
+Open Home 6 Preview.cmd
+Open Portfolio.cmd

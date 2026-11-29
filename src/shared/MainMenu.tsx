@@ -4,7 +4,6 @@ import { MainMenuRootList } from "@/shared/mobile-menu/MobileMenuCloneContext";
 type Item = { to: string; label: string };
 
 const MENU_LINKS: Item[] = [
-  { to: "/index-16", label: "Home" },
   { to: "/about-3", label: "About Me" },
   { to: "/services-2", label: "Services" },
   { to: "/portfolio-3", label: "Portfolio" },
@@ -32,6 +31,19 @@ function MenuLink({ to, label }: Item) {
 export default function MainMenu() {
   return (
     <MainMenuRootList>
+      <li className="has-dropdown">
+        <NavLink to="/index-16"><LinkSwap label="Home" /></NavLink>
+        <ul className="submenu">
+          {Array.from({ length: 16 }, (_, index) => {
+            const number = index + 1;
+            return (
+              <li key={number}>
+                <NavLink to={`/index-${number}`}><LinkSwap label={`Home ${number}`} /></NavLink>
+              </li>
+            );
+          })}
+        </ul>
+      </li>
       {MENU_LINKS.map((item) => (
         <li key={item.label}>
           <MenuLink to={item.to} label={item.label} />

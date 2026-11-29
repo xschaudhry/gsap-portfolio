@@ -1,11 +1,11 @@
 {
-  "name": "orisa-react",
+  "name": "chaudhry-usman-gsap-portfolio",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node tools/prune-dist.mjs",
     "preview": "vite preview",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix"

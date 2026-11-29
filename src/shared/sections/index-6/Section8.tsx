@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "@/shared/PreviewLink";
 import RevealText from "@/shared/effects/RevealText";
 
 // Home 6 Section 8 - Journal / Thoughts / The Design Journal

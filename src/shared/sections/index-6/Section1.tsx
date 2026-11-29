@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "@/shared/PreviewLink";
 // Home 6 Section 1 - Hero
 
 const ARROW_DIAGONAL_SVG = (
@@ -45,10 +45,11 @@ const menuItems = [
 
 export default function Section1() {
   return (
-    <div className="at-hero-area-home-6 scene p-relative z-index-1 bg-position fix pt-120 pb-150 bg-neutral-950 changeless">
+    <div id="top" className="at-hero-area-home-6 scene p-relative z-index-1 bg-position fix pt-120 pb-150 bg-neutral-950 changeless">
       <div
         className="at-hero-area-home-6-bg p-absolute top-0 start-0 w-100 h-100 opacity-50"
         data-background="/assets/imgs/pages/home-6/image-1.webp"
+        style={{ backgroundImage: "url('/assets/imgs/pages/home-6/image-1.webp')" }}
       />
       <div className="container p-relative">
         <div className="row align-items-end">

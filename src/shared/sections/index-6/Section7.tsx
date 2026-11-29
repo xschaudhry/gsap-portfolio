@@ -1,5 +1,5 @@
-import { Link } from "react-router-dom";
-import Marquee from "react-fast-marquee";
+import { Link } from "@/shared/PreviewLink";
+
 import RevealText from "@/shared/effects/RevealText";
 
 // Home 6 Section 7 - Brand Awards / Recognized Excellence
@@ -189,13 +189,7 @@ export default function Section7() {
 
           <div className="col-lg-10 col-12 mx-auto border-0 pt-60">
             <div className="carouselTicker carouselTicker-left position-relative z-1">
-              <Marquee
-                speed={40}
-                direction="left"
-                pauseOnHover={false}
-                gradient={false}
-                className="carouselTicker__marquee"
-              >
+              <div className="carouselTicker__marquee">
                 <ul className="carouselTicker__list" style={{ display: "flex", listStyle: "none", margin: 0, padding: 0, overflow: "visible", gap: "0 2rem" }}>
                   {brandLogos.map((logo, i) => (
                     <li key={i} className="carouselTicker__item" style={{ margin: "0 1.5rem", float: "none" }}>
@@ -205,7 +199,7 @@ export default function Section7() {
                     </li>
                   ))}
                 </ul>
-              </Marquee>
+              </div>
             </div>
           </div>
         </div>

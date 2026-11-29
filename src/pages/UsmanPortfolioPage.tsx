@@ -52,8 +52,10 @@ const projects = [
     title: "Lead Desk",
     description:
       "A browser-only HVAC lead desk I built to keep urgent no-heat requests and overdue callbacks visible. It uses made-up customer details, and its email drafts are never sent.",
-    href: "https://github.com/xschaudhry/lead-desk-crm-demo",
-    linkText: "View the Lead Desk source",
+    href: "/demos/lead-desk/index.html",
+    linkText: "Open the Lead Desk demo",
+    sourceHref: "https://github.com/xschaudhry/lead-desk-crm-demo",
+    sourceText: "View the source on GitHub",
     visual: "lead-desk",
   },
   {
@@ -67,6 +69,16 @@ const projects = [
     sourceHref: "https://github.com/xschaudhry/hvac-speed-to-lead-demo",
     sourceText: "View the source on GitHub",
     visual: "speed-to-lead",
+  },
+  {
+    number: "07",
+    kind: "Live tool · TRXmode",
+    title: "Missed-call revenue calculator",
+    description:
+      "A free calculator on the TRXmode site that turns a business’s own call volume, booking rate, and job value into the monthly revenue it may be losing to missed calls.",
+    href: "https://trxmode.com/calculator",
+    linkText: "Open the calculator",
+    visual: "calculator",
   },
 ];
 
@@ -131,6 +143,16 @@ function ProjectVisual({ kind }: { kind: string }) {
             <div className="stl-msg stl-msg-biz">You're booked for 10 AM–12 PM.</div>
           </div>
         </div>
+      </div>
+    );
+  }
+  if (kind === "calculator") {
+    return (
+      <div className="demo-ui demo-ui-command" aria-hidden="true">
+        <div className="demo-window-bar"><i /><i /><i /><span>trxmode.com · Calculator</span></div>
+        <div className="command-top"><b>Missed calls</b><span>Your numbers</span></div>
+        <div className="command-grid"><div><small>Missed calls / week</small><b>12</b></div><div><small>Booking rate</small><b>40%</b></div><div><small>Avg. job value</small><b>$350</b></div></div>
+        <div className="command-task"><span className="timeline-dot active" /><div><b>Estimated monthly loss</b><small>Example inputs · calculated live on the page</small></div><span className="task-arrow">↗</span></div>
       </div>
     );
   }
