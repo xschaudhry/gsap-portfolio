@@ -9,6 +9,10 @@
 - Assistant Marketing Manager, Adsells, Lahore, Pakistan (2004 – 2008)
 
 ## Work (demos use fictional data)
+- [Speed-to-Lead + Nurture (n8n)](https://github.com/xschaudhry/speed-to-lead-nurture): 21 automated tests
+- [HVAC qualifying survey (Formbricks)](https://github.com/xschaudhry/hvac-qualifying-survey): 34 automated tests
+- [Booking + no-show reminders](https://github.com/xschaudhry/booking-reminders): 61 automated tests
+- [Review request automation](https://github.com/xschaudhry/review-request-automation): 23 automated tests
 - [Lead Desk: HVAC CRM demo](https://chaudhry-usman-portfolio.vercel.app/demos/lead-desk/index.html)
 - [HVAC Speed-to-Lead prototype](https://chaudhry-usman-portfolio.vercel.app/demos/hvac-speed-to-lead/index.html)
 - [Missed-Call Revenue Calculator](https://trxmode.com/calculator)

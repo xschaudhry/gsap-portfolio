@@ -5,9 +5,79 @@ import "@/styles/usman-portfolio.css";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const projects = [
+type Project = {
+  number: string;
+  kind: string;
+  title: string;
+  description: string;
+  href: string;
+  linkText: string;
+  visual: string;
+  sourceHref?: string;
+  sourceText?: string;
+  image?: string;
+  imageAlt?: string;
+};
+
+const projects: Project[] = [
   {
     number: "01",
+    kind: "Full build · n8n · 21 automated tests",
+    title: "Speed-to-Lead + Nurture",
+    description:
+      "In demo-mode tests, a new lead triggers a text, an email, and an owner alert in under a second, then four follow-ups that respect quiet hours, consent, and STOP. Claude API drafting is built in but not yet tested with a live key. Messages are logged, not sent. The screenshot’s reply times and “written by AI” label are sample data.",
+    href: "/case-studies/speed-to-lead.pdf",
+    linkText: "Read the case study (PDF)",
+    sourceHref: "https://github.com/xschaudhry/speed-to-lead-nurture",
+    sourceText: "View the source on GitHub",
+    visual: "shot",
+    image: "/projects/speed-to-lead.webp",
+    imageAlt: "Lead desk for the fictional Peak Comfort HVAC, with reply-time figures, a lead list, and one lead's message timeline.",
+  },
+  {
+    number: "02",
+    kind: "Full build · Formbricks · 34 automated tests",
+    title: "HVAC qualifying survey",
+    description:
+      "Nine branching questions score each lead from 0 to 100. Poor fits get a polite exit, while qualified leads go to booking and speed-to-lead. The owner sees where people drop off and can edit the scoring. Demo data.",
+    href: "/case-studies/hvac-survey.pdf",
+    linkText: "Read the case study (PDF)",
+    sourceHref: "https://github.com/xschaudhry/hvac-qualifying-survey",
+    sourceText: "View the source on GitHub",
+    visual: "shot",
+    image: "/projects/hvac-survey.webp",
+    imageAlt: "Survey insights for the fictional Peak Comfort HVAC, with qualified leads, drop-off per question, and scored responses.",
+  },
+  {
+    number: "03",
+    kind: "Full build · PocketBase · 61 automated tests",
+    title: "Booking + no-show reminders",
+    description:
+      "Customers pick open arrival windows based on each tech's hours and calendar feed. They get a confirmation, a reminder, and a link to change or cancel. Slot logic is ported from Cal.diy. Demo data; messages are logged, not sent.",
+    href: "/case-studies/booking-reminders.pdf",
+    linkText: "Read the case study (PDF)",
+    sourceHref: "https://github.com/xschaudhry/booking-reminders",
+    sourceText: "View the source on GitHub",
+    visual: "shot",
+    image: "/projects/booking-reminders.webp",
+    imageAlt: "Day schedule for the fictional Peak Comfort HVAC, with three technicians' visits and one customer's reminder history.",
+  },
+  {
+    number: "04",
+    kind: "Full build · PocketBase · 23 automated tests",
+    title: "Review request automation",
+    description:
+      "A finished job queues a one-tap rating text. Happy customers see a Google review button, while low ratings open a private form and alert the manager. That form keeps a public review link too. Demo data; texts are logged, not sent.",
+    href: "/case-studies/review-requests.pdf",
+    linkText: "Read the case study (PDF)",
+    sourceHref: "https://github.com/xschaudhry/review-request-automation",
+    sourceText: "View the source on GitHub",
+    visual: "shot",
+    image: "/projects/review-requests.webp",
+    imageAlt: "Reviews overview for the fictional Peak Comfort HVAC, with response rate, weekly ratings, and private feedback to follow up.",
+  },
+  {
+    number: "05",
     kind: "Interactive demo · Simulated shop",
     title: "AI quote assistant",
     description:
@@ -17,7 +87,7 @@ const projects = [
     visual: "quote",
   },
   {
-    number: "02",
+    number: "06",
     kind: "Workflow demo · Example scenario",
     title: "Lead follow-up",
     description:
@@ -27,7 +97,7 @@ const projects = [
     visual: "followup",
   },
   {
-    number: "03",
+    number: "07",
     kind: "Calibration tool · Example jobs",
     title: "Quote accuracy kit",
     description:
@@ -37,7 +107,7 @@ const projects = [
     visual: "calibration",
   },
   {
-    number: "04",
+    number: "08",
     kind: "Interface prototype · Simulated workspace",
     title: "Service-shop command center",
     description:
@@ -47,7 +117,7 @@ const projects = [
     visual: "command",
   },
   {
-    number: "05",
+    number: "09",
     kind: "CRM demo · Fictional data",
     title: "Lead Desk",
     description:
@@ -59,7 +129,7 @@ const projects = [
     visual: "lead-desk",
   },
   {
-    number: "06",
+    number: "10",
     kind: "Interactive prototype · Simulated texts",
     title: "HVAC Speed-to-Lead",
     description:
@@ -71,7 +141,7 @@ const projects = [
     visual: "speed-to-lead",
   },
   {
-    number: "07",
+    number: "11",
     kind: "Live tool · TRXmode",
     title: "Missed-call revenue calculator",
     description:
@@ -123,7 +193,11 @@ const process = [
   },
 ];
 
-function ProjectVisual({ kind }: { kind: string }) {
+function ProjectVisual({ project }: { project: Project }) {
+  const kind = project.visual;
+  if (project.image) {
+    return <img className="project-screenshot" src={project.image} alt={project.imageAlt ?? ""} loading="lazy" />;
+  }
   if (kind === "lead-desk") {
     return <img className="project-screenshot" src="/lead-desk-dashboard.png" alt="Lead Desk dashboard with 14 fictional HVAC leads, urgent requests first, and an overdue follow-up." loading="lazy" />;
   }
@@ -285,12 +359,12 @@ export default function UsmanPortfolioPage() {
 
         <section className="work-section section-pad" id="work">
           <div className="section-kicker scroll-reveal"><span>02</span> SELECTED WORK</div>
-          <div className="section-intro-row"><h2 className="section-heading scroll-reveal">See the systems <em>in action.</em></h2><p className="section-side-copy scroll-reveal">Interactive product demonstrations built around service-business workflows. Each demo uses simulated shops, customers, and prices—not client data or client results.</p></div>
+          <div className="section-intro-row"><h2 className="section-heading scroll-reveal">See the systems <em>in action.</em></h2><p className="section-side-copy scroll-reveal">Four tested builds with public code and case studies, then interactive demos and a live calculator. The builds and demos use made-up shops, customers, and prices. They don’t show client data or client results.</p></div>
           <div className="project-grid">
             {projects.map((project) => (
               <article className={`project-card project-${project.visual}${project.sourceHref ? " has-source" : ""} scroll-reveal`} key={project.number}>
                 <a className="project-card-link" href={project.href} target="_blank" rel="noreferrer" aria-label={`${project.linkText} (opens in a new tab)`}>
-                  <div className="project-visual"><ProjectVisual kind={project.visual} /><span className="project-visual-arrow" aria-hidden="true">↗</span></div>
+                  <div className="project-visual"><ProjectVisual project={project} /><span className="project-visual-arrow" aria-hidden="true">↗</span></div>
                   <div className="project-info"><div className="project-meta"><span>{project.number} / {String(projects.length).padStart(2, "0")}</span><span>{project.kind}</span></div><h3>{project.title}</h3><p>{project.description}</p><span className="project-cta">{project.linkText} <span aria-hidden="true">↗</span></span></div>
                 </a>
                 {project.sourceHref && (

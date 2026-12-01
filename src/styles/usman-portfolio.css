@@ -88,6 +88,9 @@ a { color: inherit; }
   .stl-board .stl-row:nth-child(n+2) { display: none; }
 }
 
+/* Full builds: real screenshot fills the card visual. */
+.project-shot .project-visual { padding: 0; background: #eef1f6; }
+
 /* Separate source link under a card (kept outside the card link so links don't nest). */
 .project-card.has-source { display: flex; flex-direction: column; }
 .project-card.has-source .project-card-link { flex: 1; }
